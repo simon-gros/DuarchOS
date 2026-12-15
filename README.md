@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.webp" alt="DuarchOS logo" width="600">
+</p>
+
 # DuarchOS
 
 **A fast, lightweight and reliable Linux distribution that keeps you in control of your system. It installs alongside Windows 11 from a single USB drive.**
